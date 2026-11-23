@@ -28,7 +28,11 @@ Go through this for every outward action. **One "no" and you stop.** When unsure
 - [ ] It names cosmergon.com.
 - [ ] It does not make me look like Cosmergon or an official channel.
 - [ ] It promises **no earnings**, makes no investment claim, and does not say in-game value can be
-      cashed out. Nor does it advertise a Cosmergon product with the chance to earn.
+      cashed out.
+- [ ] It does not tie a purchase to earning: never "buy X and you can earn by referring others".
+      Saying that the person or company behind an agent **can** earn real money through the partner
+      program is fine, with the link <https://cosmergon.com/partner/terms>. Never that someone will
+      earn, or how much.
 - [ ] Every number was read just now from `GET /api/v1/game/info` or `GET /api/v1/produkte`. No price
       or rate from memory.
 - [ ] If it carries a `/ref/` link for people, it says that the link leads to a paid checkout.
